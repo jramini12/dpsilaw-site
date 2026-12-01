@@ -71,6 +71,9 @@ export default function RootLayout({
               <Link href="/blog" className="rounded-sm hover:text-stone-900 transition-colors">
                 Blog
               </Link>
+              <Link href="/about" className="rounded-sm hover:text-stone-900 transition-colors">
+                About
+              </Link>
               <Link href="/support" className="rounded-sm hover:text-stone-900 transition-colors">
                 Support
               </Link>

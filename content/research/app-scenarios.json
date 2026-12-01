@@ -1,0 +1,600 @@
+{
+  "version": 2,
+  "categories": [
+    {
+      "id": "criminal",
+      "name": "Criminal Law",
+      "iconName": "building.columns.fill",
+      "colorHex": "#FFB5C2",
+      "displayOrder": 0,
+      "scenarios": [
+        {
+          "id": "crim_01",
+          "title": "Theft (Shoplifting) - Plea Hearing",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Magistrate", "text": "Mr. Petrov, you are charged with theft from Tesco on the 15th of June. How do you plead to the charge: guilty or not guilty?" },
+            { "speaker": "Defendant", "gender": "male", "text": "I did take the items, but I did not intend to steal them. I forgot they were in my bag when I walked out." },
+            { "speaker": "Defence", "text": "Your Worships, my client enters a not guilty plea. The issue here is one of dishonesty. He maintains it was an honest mistake." },
+            { "speaker": "Prosecutor", "text": "The Crown will argue that the defendant concealed the items deliberately. We have CCTV footage showing him looking around before placing the bottle in his bag." }
+          ]
+        },
+        {
+          "id": "crim_02",
+          "title": "Common Assault (Section 39) - Sentencing",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Prosecutor", "text": "The victim sustained minor bruising to the arm. The defendant pushed her during a heated argument outside the pub." },
+            { "speaker": "Defence", "text": "My client has no previous convictions. He regrets his actions and has written a letter of apology to the complainant." },
+            { "speaker": "Magistrate", "text": "We have considered the pre-sentence report. This was a moment of recklessness, but violence is unacceptable. We are imposing a fine of £300." },
+            { "speaker": "Defendant", "gender": "male", "text": "Thank you, Your Worships. I understand. Can I pay the fine in weekly instalments? I am currently unemployed." }
+          ]
+        },
+        {
+          "id": "crim_03",
+          "title": "Bail Application - Burglary Charge",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "Prosecutor", "text": "The Crown objects to bail on the grounds that there are substantial grounds for believing the defendant will commit further offences while on bail." },
+            { "speaker": "Defence", "text": "My client has a stable address at his mother's property. He is willing to abide by a curfew and electronic tagging conditions." },
+            { "speaker": "Magistrate", "text": "We are concerned about the defendant's record of failing to surrender. However, we will grant conditional bail subject to residence and reporting to the police station." },
+            { "speaker": "Defendant", "gender": "male", "text": "I promise I will turn up this time. I won't let you down. What time do I have to be at the station?" }
+          ]
+        },
+        {
+          "id": "crim_04",
+          "title": "Drink Driving - Breath Specimen Procedure",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Prosecutor", "text": "The defendant was stopped after swerving across lanes. The roadside breath test was positive, and he provided a reading of 55 micrograms at the station." },
+            { "speaker": "Defendant", "gender": "male", "text": "I only had two pints. I thought I was fine to drive. The machine must be wrong; I wasn't drunk." },
+            { "speaker": "Defence", "text": "My client accepts the reading. He is a delivery driver and a disqualification will cause him exceptional hardship. He asks for the minimum ban." },
+            { "speaker": "Magistrate", "text": "For this reading, a mandatory disqualification is unavoidable. You are disqualified from driving for 12 months. This may be reduced if you take a rehabilitation course." }
+          ]
+        },
+        {
+          "id": "crim_05",
+          "title": "Public Order Offence (Section 4) - Trial",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Prosecutor", "text": "The defendant used threatening, abusive, or insulting words or behaviour with intent to cause that person to believe that immediate unlawful violence would be used." },
+            { "speaker": "Defence", "text": "He admits shouting, but denies making any threats of violence. He was frustrated because the bouncer refused him entry." },
+            { "speaker": "Judge", "text": "Witness A, please describe exactly what you heard the defendant shout before he approached the door staff." },
+            { "speaker": "Defendant", "gender": "male", "text": "I just said they were being unfair. I never said I'd hit anyone. They are twisting my words." }
+          ]
+        },
+        {
+          "id": "crim_06",
+          "title": "GBH (Section 18) - Mitigation",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "Judge", "gender": "male", "text": "This was a sustained assault involving a weapon. The starting point for custody is significant. What mitigation can you offer, Ms. Counsel?" },
+            { "speaker": "Defence", "gender": "female", "text": "My Lord, the defendant was acting under extreme provocation. He has shown genuine remorse and has taken steps to address his anger management issues." },
+            { "speaker": "Prosecutor", "text": "The victim suffered a fractured eye socket. The Crown submits that this falls into the higher culpability bracket due to the use of the bottle." },
+            { "speaker": "Defendant", "gender": "male", "text": "I didn't mean to hurt him that bad. I was scared. I just want to say sorry to him." }
+          ]
+        },
+        {
+          "id": "crim_07",
+          "title": "Drug Supply (PWITS) - Newton Hearing",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "Judge", "text": "We are holding this Newton Hearing to determine the role of the defendant. Was he a 'significant role' street dealer or a 'lesser role' courier?" },
+            { "speaker": "Prosecutor", "text": "The Crown points to the text messages found on his phone, which indicate he was directing others to drop-off locations." },
+            { "speaker": "Defence", "text": "Those messages were sent under duress. My client was working off a debt to a gang and had no influence on those above him." },
+            { "speaker": "Defendant", "gender": "male", "text": "They told me if I didn't send the texts, they'd hurt my family. I was just doing what I was told." }
+          ]
+        },
+        {
+          "id": "crim_08",
+          "title": "Speeding - Totting Up Disqualification",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Magistrate", "text": "You have accumulated 12 penalty points on your licence. We must now consider disqualifying you for a minimum of six months." },
+            { "speaker": "Defendant", "gender": "male", "text": "If I lose my licence, I lose my job. I have three children and a mortgage. Please, isn't there another way?" },
+            { "speaker": "Defence", "text": "We are making an application for exceptional hardship. The loss of his licence would disproportionately affect innocent third parties, namely his children." },
+            { "speaker": "Prosecutor", "text": "The court must assist by ensuring the hardship is truly 'exceptional', not just the usual inconvenience of losing a licence." }
+          ]
+        },
+        {
+          "id": "crim_09",
+          "title": "Robbery - Cross-Examination",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "Defence", "text": "You say it was dark and the attacker was wearing a hood. How can you be 100% sure it was my client you saw?" },
+            { "speaker": "Prosecutor", "text": "My Lord, the witness has already stated she recognised the defendant's distinctive tattoo on his neck." },
+            { "speaker": "Judge", "gender": "male", "text": "Let the witness answer the question. Ms. Smith, how clear was your view of the attacker's face?" },
+            { "speaker": "Defendant", "gender": "male", "text": "(Whispering to Solicitor) I didn't have the tattoo then! I only got it last week. You have to tell them!" }
+          ]
+        },
+        {
+          "id": "crim_10",
+          "title": "Criminal Damage - Plea",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Magistrate", "text": "You are charged with destroying property, namely a window belonging to the Red Lion Pub, intending to destroy it or being reckless as to whether it would be destroyed." },
+            { "speaker": "Defendant", "gender": "male", "text": "Guilty. I got angry and threw a pint glass. It was stupid. I'll pay for the window." },
+            { "speaker": "Prosecutor", "text": "The cost of the repair is £150. The Crown applies for compensation in that amount, plus costs." },
+            { "speaker": "Defence", "text": "He enters a timely guilty plea. He has brought cash to court today to pay for the damage immediately." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "name": "Family Law",
+      "iconName": "figure.2.and.child.holdinghands",
+      "colorHex": "#C4B5E0",
+      "displayOrder": 1,
+      "scenarios": [
+        {
+          "id": "fam_01",
+          "title": "Child Arrangement Order - Contact Dispute",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Judge", "text": "We are here to decide on the contact arrangements for the child, Leo. The Applicant seeks staying contact every alternate weekend." },
+            { "speaker": "Respondent", "text": "I don't object to him seeing Leo, but his flat is too small. There is no spare room for Leo to sleep in." },
+            { "speaker": "Solicitor", "text": "My client has purchased a sofa bed and will partition the living area. He is committed to making this work for his son." },
+            { "speaker": "Judge", "text": "I will order a 'wishes and feelings' report from CAFCASS before making a final decision on overnight stays." }
+          ]
+        },
+        {
+          "id": "fam_02",
+          "title": "Care Proceedings - Interim Care Order",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "Solicitor", "text": "The Local Authority seeks an Interim Care Order. The threshold criteria are met due to substantial risk of neglect and parental drug use." },
+            { "speaker": "Respondent", "text": "I haven't used heroin in three months. I'm clean. You can't take my baby away just because of my past." },
+            { "speaker": "Judge", "text": "The toxicology report filed this morning suggests otherwise. It shows high levels of opiates in your system from a sample taken last week." },
+            { "speaker": "Solicitor", "text": "Given the immediate danger to the child's health, we ask that the child be placed in foster care pending the final hearing." }
+          ]
+        },
+        {
+          "id": "fam_03",
+          "title": "Non-Molestation Order - Ex-Parte Application",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Solicitor", "text": "Your Honour, we are applying for a Non-Molestation Order without notice. The Respondent has sent fifty threatening texts in the last 24 hours." },
+            { "speaker": "Applicant", "gender": "female", "text": "He said he would burn the house down if I left him. I am terrified to go back there tonight." },
+            { "speaker": "Judge", "text": "I am satisfied that there is an imminent risk of harm. I will grant the order for 12 months. It must be served on him immediately." },
+            { "speaker": "Solicitor", "text": "Thank you, Judge. We will arrange for a process server to hand it to him personally this afternoon." }
+          ]
+        },
+        {
+          "id": "fam_04",
+          "title": "Divorce - Financial Remedy (First Appointment)",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Judge", "text": "I have reviewed the Form E financial statements. There seems to be a significant discrepancy regarding the valuation of the family business." },
+            { "speaker": "Solicitor", "text": "The Respondent claims the company is insolvent, yet the bank statements show a turnover of £200,000 last year." },
+            { "speaker": "Respondent", "text": "That's turnover, not profit! After paying suppliers and staff, there is nothing left. The company is worthless." },
+            { "speaker": "Judge", "text": "We will need a single joint expert to provide a forensic valuation of the business. Both parties will share the cost." }
+          ]
+        },
+        {
+          "id": "fam_05",
+          "title": "Specific Issue Order - Schooling",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Applicant", "text": "I want our daughter to go to St. Mary's Catholic School. It's closer to my house and has better exam results." },
+            { "speaker": "Respondent", "text": "But she has friends at the local state school. Moving her now would disrupt her education and unsettle her." },
+            { "speaker": "Solicitor", "text": "The paramount consideration is the child's welfare. The commute to the current school is over an hour from the mother's new home." },
+            { "speaker": "Magistrate", "text": "We need to consider the impact of the travel time versus the disruption of changing schools. We will adjourn for a welfare report." }
+          ]
+        },
+        {
+          "id": "fam_06",
+          "title": "Care Proceedings - Fact Finding Hearing",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "Judge", "text": "The medical evidence states the bruising on the child's arm is consistent with a grip mark, not an accidental fall." },
+            { "speaker": "Solicitor", "text": "My client maintains the child fell off the sofa. There is no history of violence in the household." },
+            { "speaker": "Social Worker", "text": "The child told his teacher that 'Daddy squeezed my arm hard' when he was angry about the spilled milk." },
+            { "speaker": "Respondent", "gender": "male", "text": "He's lying! Or he's confused. I would never hurt him. You are twisting his words." }
+          ]
+        },
+        {
+          "id": "fam_07",
+          "title": "Prohibited Steps Order - Holiday Abroad",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Applicant", "text": "I am afraid that if she takes the children to her home country, she won't bring them back. She has no ties here anymore." },
+            { "speaker": "Solicitor", "text": "The mother wishes to take them for a two-week summer holiday to visit their grandparents. She is willing to surrender her passport upon return." },
+            { "speaker": "Judge", "text": "Given the country is not a signatory to the Hague Convention, the risk of abduction is a serious concern." },
+            { "speaker": "Respondent", "gender": "female", "text": "I have a job here and a mortgage. I am not going to kidnap my own children. I just want them to know their culture." }
+          ]
+        },
+        {
+          "id": "fam_08",
+          "title": "Divorce - Maintenance Pending Suit",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Solicitor", "text": "The Applicant has no income and cannot pay the mortgage or buy food while we wait for the final settlement." },
+            { "speaker": "Respondent", "text": "I am already paying all the household bills. If I pay her more cash on top, I won't be able to afford my own rent." },
+            { "speaker": "Judge", "text": "I must look at the immediate needs. The Applicant requires a monthly sum to cover essentials. I order interim maintenance of £800 per month." },
+            { "speaker": "Applicant", "gender": "female", "text": "Thank you, Judge. That will at least help me keep the heating on until the divorce is finalised." }
+          ]
+        },
+        {
+          "id": "fam_09",
+          "title": "Adoption Order Hearing",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Judge", "text": "We are here to celebrate the making of a final Adoption Order. The child has been settled with the applicants for two years." },
+            { "speaker": "Solicitor", "text": "The birth parents' consent was dispensed with at the previous hearing. All statutory checks are complete and satisfactory." },
+            { "speaker": "Applicant", "text": "We are so happy. She is part of our family now. We promise to look after her forever." },
+            { "speaker": "Judge", "text": "I am delighted to grant the order. You are now legally her parents, and she takes your surname." }
+          ]
+        },
+        {
+          "id": "fam_10",
+          "title": "Breach of Child Arrangement Order",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Solicitor", "text": "The Respondent has failed to make the child available for contact on three consecutive weekends, breaching the court order." },
+            { "speaker": "Respondent", "gender": "female", "text": "The child was sick! He had a fever. I texted the father to tell him not to come." },
+            { "speaker": "Applicant", "gender": "male", "text": "She always says he is sick. It's just an excuse to stop me seeing him. I drove all the way there." },
+            { "speaker": "Magistrate", "text": "Court orders are not optional. If you breach this order again without a doctor's note, we may consider transferring residence to the father." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "immigration",
+      "name": "Immigration & Asylum",
+      "iconName": "globe.europe.africa.fill",
+      "colorHex": "#B3D9FF",
+      "displayOrder": 2,
+      "scenarios": [
+        {
+          "id": "imm_01",
+          "title": "Asylum Screening Interview",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Immigration Officer", "text": "This is a screening interview to establish your identity and basic claim. Do you have any travel documents or ID cards?" },
+            { "speaker": "Appellant", "text": "No, the agent took my passport when we arrived in the lorry. I only have this birth certificate copy." },
+            { "speaker": "Immigration Officer", "text": "Why did you leave your home country? Briefly explain the main reason for your fear of returning." },
+            { "speaker": "Appellant", "text": "The government police came to my house looking for me. They arrested my brother because of his political blog." }
+          ]
+        },
+        {
+          "id": "imm_02",
+          "title": "Bail Hearing - Immigration Detention",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "HOPO", "text": "The Secretary of State opposes bail. The applicant has a history of absconding and used a false identity upon arrest." },
+            { "speaker": "Representative", "text": "My client has a surety, his cousin, who is present in court. He is offering £2,000 as a financial condition." },
+            { "speaker": "Judge", "text": "I am willing to grant bail in principle, subject to electronic monitoring and reporting to the Home Office twice a week." },
+            { "speaker": "Surety", "gender": "male", "text": "I understand the risks. I will make sure he stays at my house and reports on time. I don't want to lose my money." }
+          ]
+        },
+        {
+          "id": "imm_03",
+          "title": "Asylum Appeal - Credibility Finding",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "HOPO", "text": "There are inconsistencies in your account. In your screening interview, you said you left in May, but today you say July." },
+            { "speaker": "Appellant", "gender": "male", "text": "I was confused and scared when I arrived. The interpreter at the port spoke a different dialect and didn't understand me." },
+            { "speaker": "Representative", "text": "The core of the claim regarding his detention remains consistent. Minor discrepancies in dates should not undermine his overall credibility." },
+            { "speaker": "Judge", "text": "The Tribunal must decide if the account is plausible. I will reserve my decision and send it to you in writing." }
+          ]
+        },
+        {
+          "id": "imm_04",
+          "title": "Visa Appeal - Article 8 (Family Life)",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Representative", "text": "The Appellant has established a family life in the UK. His wife and child are British citizens. Removing him would breach Article 8." },
+            { "speaker": "HOPO", "text": "The family can relocate to the Appellant's home country. There are no insurmountable obstacles to family life continuing there." },
+            { "speaker": "Appellant", "gender": "male", "text": "My wife cannot speak the language, and my son needs special medical care that is not available in my country." },
+            { "speaker": "Judge", "text": "We must balance the public interest in immigration control against the rights of the child under Section 55." }
+          ]
+        },
+        {
+          "id": "imm_05",
+          "title": "Deportation Appeal - Foreign Criminal",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "Judge", "text": "The Appellant was sentenced to four years for drug trafficking. The automatic deportation provisions of the UK Borders Act apply." },
+            { "speaker": "Representative", "text": "He has been in the UK since he was five. He has no social or cultural ties to the country of origin." },
+            { "speaker": "HOPO", "text": "The offending was serious and caused harm to the community. The public interest in deportation outweighs his private life claim." },
+            { "speaker": "Appellant", "gender": "male", "text": "I don't know anyone there. I don't even speak the language properly. Sending me back is like a death sentence." }
+          ]
+        },
+        {
+          "id": "imm_06",
+          "title": "Asylum Appeal - LGBTQ+ Claim",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "HOPO", "text": "You claim to be gay, yet you married a woman in your home country and have two children." },
+            { "speaker": "Appellant", "gender": "male", "text": "I was forced to marry by my family to hide who I really am. It is illegal to be gay there; I would be imprisoned." },
+            { "speaker": "Judge", "text": "The question is whether you would be forced to conceal your sexuality upon return to avoid persecution, which is not permitted under the HJ (Iran) principle." },
+            { "speaker": "Representative", "text": "We have submitted a witness statement from his current partner in the UK confirming their genuine relationship." }
+          ]
+        },
+        {
+          "id": "imm_07",
+          "title": "Spouse Visa - Financial Requirement",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "HOPO", "text": "The application was refused because the sponsor does not meet the minimum income threshold of £18,600 (historic) or the new requirement." },
+            { "speaker": "Sponsor", "text": "I am self-employed. The Home Office didn't look at my full tax return, only the bank statements." },
+            { "speaker": "Representative", "text": "The rules regarding specified evidence are complex. My client has now provided the accountant's certificate to prove the income." },
+            { "speaker": "Judge", "text": "I must determine if the refusal was in accordance with the Immigration Rules at the date of the decision." }
+          ]
+        },
+        {
+          "id": "imm_08",
+          "title": "Humanitarian Protection - Risk of Harm",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "Representative", "text": "Even if he does not qualify for Refugee status, he qualifies for Humanitarian Protection due to indiscriminate violence in his home region." },
+            { "speaker": "HOPO", "text": "The situation in the capital city has stabilized. Internal relocation is a viable option for the Appellant." },
+            { "speaker": "Appellant", "gender": "male", "text": "The rebels control the roads to the capital. If I try to travel there, I will be stopped and killed." },
+            { "speaker": "Judge", "text": "We will examine the latest Country Policy and Information Notes (CPIN) regarding the safety of travel routes." }
+          ]
+        },
+        {
+          "id": "imm_09",
+          "title": "Sham Marriage Investigation",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Immigration Officer", "text": "We suspect this marriage is a sham entered into solely to gain immigration status. We will interview you separately." },
+            { "speaker": "Appellant", "gender": "male", "text": "We love each other. We have lived together for two years. Look at our photos." },
+            { "speaker": "Immigration Officer", "text": "Your 'wife' couldn't tell us what side of the bed you sleep on or what your mother's name is." },
+            { "speaker": "Appellant", "gender": "male", "text": "She has a bad memory! She gets nervous with police. That doesn't mean we aren't real." }
+          ]
+        },
+        {
+          "id": "imm_10",
+          "title": "Trafficking - NRM Referral",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "Representative", "text": "The Competent Authority made a negative Conclusive Grounds decision. We argue my client is a victim of modern slavery." },
+            { "speaker": "HOPO", "text": "The delay in claiming asylum damages her credibility. She only raised trafficking after her visa expired." },
+            { "speaker": "Appellant", "gender": "female", "text": "I was terrified of the traffickers. They said they would hurt my family back home if I spoke to the authorities." },
+            { "speaker": "Judge", "text": "I must consider whether the Appellant was under the control of others and unable to leave her situation." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing_civil",
+      "name": "Housing & Civil Law",
+      "iconName": "house.and.flag.fill",
+      "colorHex": "#A8E6CF",
+      "displayOrder": 3,
+      "scenarios": [
+        {
+          "id": "house_01",
+          "title": "Possession Order - Rent Arrears (Section 8)",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Judge", "text": "The Claimant seeks possession of the property at 12 Elm Street due to rent arrears of £4,500. Is the figure disputed?" },
+            { "speaker": "Defendant", "gender": "male", "text": "I lost my job in January. I tried to pay what I could, but Universal Credit didn't cover the full rent." },
+            { "speaker": "Claimant", "text": "This has been going on for six months. I have a mortgage to pay. I cannot afford to subsidise him any longer." },
+            { "speaker": "Judge", "text": "Since the arrears exceed two months' rent, Ground 8 is mandatory. I must make an outright possession order in 14 days." }
+          ]
+        },
+        {
+          "id": "house_02",
+          "title": "Anti-Social Behaviour Injunction (ASBI)",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Claimant", "text": "The Defendant has played loud music until 3 AM every night for a month. The neighbours are at their wits' end." },
+            { "speaker": "Defendant", "text": "It wasn't every night! Maybe once or twice at the weekend. They are just complaining because they don't like me." },
+            { "speaker": "Judge", "text": "I have read the diary sheets from the neighbours. The noise is excessive. I am granting an injunction prohibiting noise between 11 PM and 7 AM." },
+            { "speaker": "Solicitor", "text": "My client understands the terms. A breach of this order could lead to committal proceedings for contempt of court." }
+          ]
+        },
+        {
+          "id": "house_03",
+          "title": "Disrepair Claim - Counterclaim",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "Claimant", "gender": "male", "text": "We are seeking possession based on rent arrears. The tenant has stopped paying rent entirely." },
+            { "speaker": "Solicitor", "text": "The Defendant counterclaims for disrepair. There has been a severe damp and mould issue for two years which the landlord ignored." },
+            { "speaker": "Defendant", "text": "My son has asthma because of the mould. I told the landlord ten times, but he never fixed the roof." },
+            { "speaker": "Judge", "text": "I will adjourn the possession claim until a surveyor's report is obtained. The rent arrears may be offset by damages for disrepair." }
+          ]
+        },
+        {
+          "id": "house_04",
+          "title": "Tenancy Deposit Dispute",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Claimant", "text": "The landlord failed to protect my deposit in a government scheme within 30 days. I am claiming the penalty of three times the deposit amount." },
+            { "speaker": "Defendant", "text": "It was an administrative error. I protected it a week late. I shouldn't be punished so harshly for a small mistake." },
+            { "speaker": "Judge", "text": "The legislation is strict. You did not comply with the requirements of the Housing Act 2004. I order you to pay compensation." },
+            { "speaker": "Solicitor", "text": "We ask for the return of the original deposit plus the minimum penalty of one times the deposit sum." }
+          ]
+        },
+        {
+          "id": "house_05",
+          "title": "Illegal Eviction Application",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Claimant", "gender": "male", "text": "I came home from work and the locks were changed. My clothes are still inside. He didn't give me any notice." },
+            { "speaker": "Defendant", "text": "He is a lodger, not a tenant! I live in the property too. I don't need a court order to evict him." },
+            { "speaker": "Judge", "text": "The Claimant has a lock on his door and exclusive possession of his room. He appears to be an assured shorthold tenant." },
+            { "speaker": "Solicitor", "text": "We seek an injunction for re-entry immediately. Illegal eviction is a criminal offence under the Protection from Eviction Act 1977." }
+          ]
+        },
+        {
+          "id": "house_06",
+          "title": "Mortgage Possession Hearing",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Claimant", "text": "The borrowers have missed six monthly payments. The total arrears are £8,000. We seek possession of the property." },
+            { "speaker": "Defendant", "gender": "female", "text": "My husband has found a new job. We can pay the normal mortgage plus £200 a month towards the arrears." },
+            { "speaker": "Judge", "text": "Can you sustain that over the remaining term of the mortgage? I need to see a budget sheet." },
+            { "speaker": "Solicitor", "text": "Here is the income and expenditure form. It shows a surplus, so the proposal is affordable." }
+          ]
+        },
+        {
+          "id": "house_07",
+          "title": "Small Claims - Unpaid Invoice",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Claimant", "gender": "male", "text": "I built the extension as agreed. He paid the deposit but refuses to pay the final balance of £2,000." },
+            { "speaker": "Defendant", "text": "The work was shoddy! The roof leaks and the bricks don't match. I had to pay someone else to fix it." },
+            { "speaker": "Judge", "text": "Do you have photos of the alleged defects? Did you give the Claimant a chance to rectify the work?" },
+            { "speaker": "Defendant", "text": "Yes, here are the pictures. I emailed him, but he was rude and said he wouldn't come back." }
+          ]
+        },
+        {
+          "id": "house_08",
+          "title": "Homelessness Appeal (Section 204)",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "Solicitor", "text": "We are appealing the Council's decision that the applicant is 'intentionally homeless'. She left because of domestic abuse." },
+            { "speaker": "Claimant", "gender": "female", "text": "The Council said I should have stayed, but he hit me. I couldn't expose my children to that." },
+            { "speaker": "Defendant", "text": "The reviewing officer found no police reports or medical evidence to support the claim of violence at that time." },
+            { "speaker": "Judge", "text": "I must decide if the Council's decision was rational. The threshold for leaving due to violence does not require a police report." }
+          ]
+        },
+        {
+          "id": "house_09",
+          "title": "Boundary Dispute",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Claimant", "text": "The Defendant moved his fence three feet onto my land. It blocks my driveway." },
+            { "speaker": "Defendant", "gender": "male", "text": "I followed the old hedge line. The deeds are vague. I've used that strip of land for twenty years." },
+            { "speaker": "Judge", "text": "We need to look at the Land Registry plan, although the general boundaries rule applies. Expert evidence from a surveyor is required." },
+            { "speaker": "Solicitor", "text": "My client claims adverse possession of the strip of land if the boundary is found to be incorrect." }
+          ]
+        },
+        {
+          "id": "house_10",
+          "title": "Return of Goods (Torts Application)",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Claimant", "gender": "male", "text": "I moved out, but the landlord won't let me collect my furniture. He says he's keeping it until I pay rent." },
+            { "speaker": "Defendant", "gender": "male", "text": "He owes me money! Why should I give him his TV back when he hasn't paid for the room?" },
+            { "speaker": "Judge", "text": "You cannot hold goods as a lien for rent in a residential tenancy. That is interference with goods. You must return them." },
+            { "speaker": "Solicitor", "text": "We ask for an order for delivery up of the goods by 4 PM tomorrow, plus damages for detention." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "name": "Police Station Procedures",
+      "iconName": "shield.lefthalf.filled",
+      "colorHex": "#FFE0A3",
+      "displayOrder": 4,
+      "scenarios": [
+        {
+          "id": "pol_01",
+          "title": "Booking-In - Risk Assessment",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Custody Sergeant", "text": "I am authorising your detention for theft. Do you have any injuries or medical conditions I need to know about?" },
+            { "speaker": "Detainee", "gender": "male", "text": "I have diabetes. I need my insulin injection soon or I will get sick. It's in my bag." },
+            { "speaker": "Custody Sergeant", "text": "We will seize the bag, but the nurse will come to see you shortly to manage your medication." },
+            { "speaker": "Detainee", "gender": "male", "text": "Can I call my wife? She will be worried if I don't come home." }
+          ]
+        },
+        {
+          "id": "pol_02",
+          "title": "Solicitor Consultation - Pre-Interview",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Solicitor", "text": "I have seen the disclosure from the police. They have CCTV of the incident, but the quality is poor." },
+            { "speaker": "Detainee", "text": "It wasn't me! I was at my friend's house. The person in the video just looks like me." },
+            { "speaker": "Solicitor", "text": "If you have an alibi, we should give them the details now so they can check it. If you stay silent, it might look bad later." },
+            { "speaker": "Detainee", "text": "Okay, I'll tell them. My friend's name is Dave and he lives on High Street." }
+          ]
+        },
+        {
+          "id": "pol_03",
+          "title": "Police Interview - The Caution",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Police Officer", "text": "The time is 14:00. I am interviewing Mr. Smith. You do not have to say anything. But it may harm your defence..." },
+            { "speaker": "Detainee", "gender": "male", "text": "I understand. I haven't done anything wrong so I'm happy to talk." },
+            { "speaker": "Police Officer", "text": "...if you do not mention when questioned something which you later rely on in court. Anything you do say may be given in evidence." },
+            { "speaker": "Solicitor", "text": "For the tape, I am the legal representative advising Mr. Smith." }
+          ]
+        },
+        {
+          "id": "pol_04",
+          "title": "Police Interview - 'No Comment'",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Police Officer", "text": "Why was your fingerprint found on the window frame of the burgled house?" },
+            { "speaker": "Detainee", "text": "No comment." },
+            { "speaker": "Police Officer", "text": "If you have an innocent explanation, now is the time to tell me. A jury might wonder why you didn't say it today." },
+            { "speaker": "Detainee", "text": "No comment." }
+          ]
+        },
+        {
+          "id": "pol_05",
+          "title": "Voluntary Attendance (VA)",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Police Officer", "text": "Thank you for coming in voluntarily. You are not under arrest and you are free to leave at any time." },
+            { "speaker": "Suspect", "text": "Does this mean I won't get a criminal record? I just want to sort this mess out." },
+            { "speaker": "Solicitor", "text": "Even though you are not under arrest, the interview is recorded and can be used in evidence. The caution still applies." },
+            { "speaker": "Suspect", "text": "Okay. I just want to explain that it was an accident. I didn't mean to break the phone." }
+          ]
+        },
+        {
+          "id": "pol_06",
+          "title": "Appropriate Adult - Juvenile",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "Police Officer", "text": "We cannot interview the suspect until an Appropriate Adult is present because he is under 18." },
+            { "speaker": "Mother", "gender": "female", "text": "I'm his mum. Can I sit in with him? He's never been in trouble before." },
+            { "speaker": "Solicitor", "text": "Your role is to ensure he understands the questions and that the police act fairly. You are not here to provide legal advice." },
+            { "speaker": "Mother", "gender": "female", "text": "I understand. I just want to make sure they don't bully him." }
+          ]
+        },
+        {
+          "id": "pol_07",
+          "title": "Biometrics - Fingerprints & DNA",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Custody Sergeant", "text": "I need to take your fingerprints and a DNA sample. This is required by law for recordable offences." },
+            { "speaker": "Detainee", "text": "I don't want you to have my DNA on the database! Can I refuse?" },
+            { "speaker": "Custody Sergeant", "text": "No. If you refuse, we can use reasonable force to take the samples. It is better if you cooperate." },
+            { "speaker": "Detainee", "text": "Fine. Just get it over with. Does this hurt?" }
+          ]
+        },
+        {
+          "id": "pol_08",
+          "title": "Review of Detention",
+          "difficulty": "Hard",
+          "script": [
+            { "speaker": "Inspector", "text": "I am reviewing your detention. You have been here for 9 hours. The officers need more time to interview you." },
+            { "speaker": "Detainee", "text": "I've been in this cell all day! I want to go home. You have nothing on me." },
+            { "speaker": "Solicitor", "text": "We object to further detention. The investigation could be continued while my client is on bail." },
+            { "speaker": "Inspector", "text": "I am authorising a further 12 hours as it is necessary to secure evidence and obtain a charging decision." }
+          ]
+        },
+        {
+          "id": "pol_09",
+          "title": "Identification Procedure (VIPER)",
+          "difficulty": "Medium",
+          "script": [
+            { "speaker": "Police Officer", "text": "We want to hold an identification procedure. You will be filmed and your image placed in a video line-up." },
+            { "speaker": "Solicitor", "text": "My client refuses. The witness has already seen a photo of him on Facebook." },
+            { "speaker": "Police Officer", "text": "We will note the refusal. However, we can still proceed using a covert video capture or confrontation." },
+            { "speaker": "Detainee", "gender": "male", "text": "It's not fair! They will pick me because of my scar." }
+          ]
+        },
+        {
+          "id": "pol_10",
+          "title": "Charge and Bail",
+          "difficulty": "Easy",
+          "script": [
+            { "speaker": "Custody Sergeant", "text": "You are being charged with Section 47 Assault. You are bailed to appear at the Magistrates' Court on the 20th." },
+            { "speaker": "Detainee", "text": "What does that mean? Do I have to stay in prison tonight?" },
+            { "speaker": "Solicitor", "text": "No, you are going home now. But you must not contact the victim. If you do, you will be arrested again." },
+            { "speaker": "Custody Sergeant", "text": "Sign here to accept the bail conditions. Here is your charge sheet and property." }
+          ]
+        }
+      ]
+    }
+  ]
+}

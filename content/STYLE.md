@@ -39,6 +39,22 @@ Patterns:
 - Questions as headings in every section, or a FAQ block bolted on the end.
 - Em dashes or en dashes.
 
+## Original material
+
+Every post should contain something a reader can't get from CIOL's pages or another blog.
+
+- **The app's own practice dialogues** are in `content/research/app-scenarios.json` (written for the DPSI Law app, ours to use). Quote a short excerpt (up to about 6 lines) as the worked example when it fits, and say it comes from one of the app's practice dialogues. Don't paste whole scripts.
+- Worked examples you build yourself from real legal language: a sentence, the trap in it, and how you'd render it.
+- Never reproduce third-party glossaries or exam papers. Link to them instead.
+
+## Leave room for our interpreter
+
+The posts are checked by a public service interpreter, the owner's wife. Her experience is what makes this site worth reading, so the draft must make space for it:
+
+- Never write in her voice, invent her experiences, or claim she said anything.
+- In the pull request description, add a section "Questions for our interpreter" with 2 short, specific questions whose answers would make this post better (e.g. "What did you do when you didn't know a term mid-role-play?"). She'll answer by adding a short quote block to the post: `> **From our interpreter:** ...`
+- Some posts will become audio talks recorded by her, with the post as the transcript. Only she sets the `audio` field. Never add it yourself.
+
 ## Before opening the pull request
 
 Read the post aloud in your head, top to bottom, as a sceptical editor hunting for AI tells. For every sentence ask: would a person who has sat this exam say it like this? Rewrite anything stiff, generic or padded. Then cut 10%. Then run `node scripts/check-posts.mts` on it.

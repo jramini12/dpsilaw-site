@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { formatDate, getAllPosts, getPost } from "@/lib/blog";
-import { APP_STORE_URL, SITE_NAME, SITE_URL } from "@/lib/site";
+import { APP_STORE_URL, REVIEWER, SITE_NAME, SITE_URL } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -43,7 +43,16 @@ export default async function BlogPost({ params }: Props) {
     dateModified: post.updated ?? post.date,
     mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
     publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+    author: REVIEWER.name
+      ? { "@type": "Person", name: REVIEWER.name, ...(REVIEWER.credentials && { jobTitle: REVIEWER.credentials }) }
+      : { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/about` },
+    ...(post.audio && {
+      audio: { "@type": "AudioObject", contentUrl: `${SITE_URL}${post.audio}`, name: post.audioCaption ?? post.title },
+    }),
   };
+  const checkedBy = REVIEWER.name
+    ? `${REVIEWER.name}${REVIEWER.credentials ? `, ${REVIEWER.credentials}` : ""}`
+    : "a public service interpreter";
 
   return (
     <article className="mx-auto max-w-3xl px-6 py-16 sm:py-20">
@@ -63,6 +72,24 @@ export default async function BlogPost({ params }: Props) {
         )}{" "}
         · {post.readingMinutes} min read
       </p>
+      <p className="mt-2 text-sm text-stone-500">
+        Researched from CIOL, NRPSI and Ministry of Justice sources and checked by {checkedBy}.{" "}
+        <Link href="/about" className="underline underline-offset-2 hover:text-stone-900 transition-colors">
+          How we write these guides
+        </Link>
+      </p>
+
+      {post.audio && (
+        <figure className="mt-8 rounded-2xl border border-stone-200 bg-white p-4 sm:p-5">
+          <figcaption className="text-sm font-medium text-stone-900">
+            {post.audioCaption ?? "Listen: our interpreter talks this through"}
+          </figcaption>
+          <audio controls preload="none" src={post.audio} className="mt-3 w-full">
+            Your browser can&apos;t play this audio. The full transcript is below.
+          </audio>
+          <p className="mt-2 text-xs text-stone-500">The article below is the transcript, lightly edited.</p>
+        </figure>
+      )}
 
       <div className="post-body mt-10" dangerouslySetInnerHTML={{ __html: post.html }} />
 

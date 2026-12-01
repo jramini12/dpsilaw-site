@@ -10,9 +10,20 @@ import { renderMarkdown, type Heading } from "./markdown";
  * description: One or two sentences for Google and link previews (under 160 characters).
  * date: 2026-12-01
  * updated: 2026-12-05   (optional)
+ * audio: /audio/<slug>.m4a   (optional: a talk by our interpreter; the post body is its transcript)
+ * audioCaption: Our interpreter on ...   (optional)
  * ---
  */
-export type PostMeta = { slug: string; title: string; description: string; date: string; updated?: string };
+export type PostMeta = {
+  slug: string;
+  title: string;
+  description: string;
+  date: string;
+  updated?: string;
+  /** Optional audio talk in public/audio, e.g. "/audio/sight-translation.m4a". */
+  audio?: string;
+  audioCaption?: string;
+};
 export type Post = PostMeta & { html: string; headings: Heading[]; readingMinutes: number };
 
 const DIR = path.join(process.cwd(), "content", "blog");
@@ -36,6 +47,8 @@ function parse(slug: string, raw: string): Post {
     description: fields.description,
     date: fields.date,
     updated: fields.updated || undefined,
+    audio: fields.audio || undefined,
+    audioCaption: fields.audioCaption || undefined,
     html,
     headings,
     readingMinutes: Math.max(1, Math.round(words / 220)),

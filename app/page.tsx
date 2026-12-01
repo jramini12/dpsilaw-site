@@ -1,3 +1,4 @@
+import { APP_STORE_URL } from "@/lib/site";
 import Image from "next/image";
 
 const features = [
@@ -58,10 +59,12 @@ export default function Home() {
                 pause, slow down and record yourself interpreting.
               </p>
               <div className="mt-10 flex flex-wrap items-center gap-4">
-                <p className="inline-flex items-center gap-2 rounded-full border border-dashed border-stone-300 bg-stone-100/80 px-4 py-2 text-sm font-medium text-stone-600 cursor-default select-none">
-                  <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-stone-400" />
-                  Coming soon to the App Store
-                </p>
+                <a
+                  href={APP_STORE_URL}
+                  className="inline-flex h-12 items-center rounded-full bg-stone-900 px-6 text-sm font-medium text-white hover:bg-stone-700 transition-colors"
+                >
+                  Download on the App Store
+                </a>
                 <a
                   href="#features"
                   className="inline-flex h-12 items-center rounded-full border border-stone-300 bg-white px-6 text-sm font-medium text-stone-900 hover:border-stone-400 transition-colors"

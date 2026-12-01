@@ -47,7 +47,7 @@ export default function OpengraphImage() {
             Flashcards and karaoke-style courtroom practice for UK DPSI Law candidates.
           </div>
         </div>
-        <div style={{ fontSize: 24, color: "#0f766e" }}>iPhone · Coming soon to the App Store</div>
+        <div style={{ fontSize: 24, color: "#0f766e" }}>iPhone · On the App Store</div>
       </div>
     ),
     size,

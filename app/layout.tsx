@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
+import { SITE_URL } from "@/lib/site";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -19,12 +20,12 @@ export const metadata: Metadata = {
   },
   description:
     "Flashcards and karaoke-style courtroom practice scenarios for UK DPSI Law candidates. Build legal vocabulary and rehearse live interpreting drills.",
-  metadataBase: new URL("https://dpsi-law.vercel.app"),
+  metadataBase: new URL(SITE_URL),
   openGraph: {
     title: "DPSI Law: Interpreter Prep",
     description:
       "Flashcards and karaoke-style courtroom practice scenarios for UK DPSI Law candidates.",
-    url: "https://dpsi-law.vercel.app",
+    url: SITE_URL,
     siteName: "DPSI Law: Interpreter Prep",
     type: "website",
     locale: "en_GB",
@@ -67,8 +68,8 @@ export default function RootLayout({
               <Link href="/" className="rounded-sm hover:text-stone-900 transition-colors">
                 Home
               </Link>
-              <Link href="/privacy" className="rounded-sm hover:text-stone-900 transition-colors">
-                Privacy
+              <Link href="/blog" className="rounded-sm hover:text-stone-900 transition-colors">
+                Blog
               </Link>
               <Link href="/support" className="rounded-sm hover:text-stone-900 transition-colors">
                 Support

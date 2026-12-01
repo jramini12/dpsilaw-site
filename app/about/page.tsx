@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function About() {
   const interpreter = REVIEWER.name
-    ? `${REVIEWER.name}${REVIEWER.credentials ? `, ${REVIEWER.credentials},` : ""}`
+    ? `${REVIEWER.name}, a public service interpreter${REVIEWER.credentials ? ` (${REVIEWER.credentials})` : ""}`
     : "a public service interpreter";
 
   return (
@@ -20,8 +20,7 @@ export default function About() {
 
       <div className="post-body mt-10">
         <p>
-          We&apos;re a small family team. One of us builds apps, and the other is {interpreter}, an interpreter
-          herself. We built the DPSI Law app for candidates preparing for the Law pathway, and these guides go with it.
+          We&apos;re a small family team. One of us builds apps, and the other is {interpreter}. We built the DPSI Law app for candidates preparing for the Law pathway, and these guides go with it.
         </p>
 
         <h2 id="how-a-guide-is-made">How a guide is made</h2>

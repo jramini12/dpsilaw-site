@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AppCta } from "@/components/AppCta";
 import { LangSwitcher } from "@/components/LangSwitcher";
+import { Bidi } from "@/components/Rich";
 import { CORE_TERMS } from "@/content/i18n/core-terms";
 import { LOCALES, getLocaleContent, isLocale, pageMetadata, pagePath } from "@/lib/i18n";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
@@ -25,6 +26,7 @@ export default async function Glossary({ params }: Props) {
   if (!isLocale(lang)) notFound();
   const c = getLocaleContent(lang);
   const g = c.glossary;
+  const rtl = c.dir === "rtl";
   const en = new Map(CORE_TERMS.map((t) => [t.id, t.en]));
   const rows = g.entries.map((e) => ({ ...e, en: en.get(e.id) ?? e.id }));
   const inLanguage = lang === "zh" ? "zh-Hans" : lang;
@@ -50,13 +52,13 @@ export default async function Glossary({ params }: Props) {
     <article className="mx-auto max-w-5xl px-6 py-12 sm:py-16">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <LangSwitcher current={lang} kind="uk-legal-glossary" label={c.ui.languageLabel} />
-      <h1 className="mt-8 text-3xl sm:text-4xl font-semibold tracking-tight text-stone-900 text-balance">{g.h1}</h1>
-      <p className="mt-4 max-w-3xl text-lg leading-relaxed text-stone-600">{g.standfirst}</p>
+      <h1 className="mt-8 text-3xl sm:text-4xl font-semibold tracking-tight text-stone-900 text-balance"><Bidi text={g.h1} rtl={rtl} /></h1>
+      <p className="mt-4 max-w-3xl text-lg leading-relaxed text-stone-600"><Bidi text={g.standfirst} rtl={rtl} /></p>
       <div className="mt-4 max-w-3xl space-y-3 text-stone-700 leading-relaxed">
         {g.howToUse.map((p, i) => (
-          <p key={i}>{p}</p>
+          <p key={i}><Bidi text={p} rtl={rtl} /></p>
         ))}
-        <p className="text-sm text-stone-500">{c.ui.glossaryTableNote}</p>
+        <p className="text-sm text-stone-500"><Bidi text={c.ui.glossaryTableNote} rtl={rtl} /></p>
         <p className="text-sm">
           <Link href={pagePath(lang, "dpsi-law-guide")} className="text-teal-700 underline underline-offset-3 hover:text-teal-900">
             {g.guideLink}
@@ -85,9 +87,9 @@ export default async function Glossary({ params }: Props) {
               >
                 <span lang="en-GB" className="term-en inline-block">{r.en}</span>
               </th>
-              <td className="mt-1 block text-stone-900 sm:table-cell sm:px-3 sm:py-3 sm:align-top">{r.term}</td>
+              <td className="mt-1 block text-stone-900 sm:table-cell sm:px-3 sm:py-3 sm:align-top"><Bidi text={r.term} rtl={rtl} /></td>
               <td className="mt-1 block text-sm leading-relaxed text-stone-600 sm:table-cell sm:px-3 sm:py-3 sm:align-top">
-                {r.note}
+                <Bidi text={r.note} rtl={rtl} />
               </td>
             </tr>
           ))}

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AppCta } from "@/components/AppCta";
 import { LangSwitcher } from "@/components/LangSwitcher";
-import { Rich } from "@/components/Rich";
+import { Bidi, Rich } from "@/components/Rich";
 import { LOCALES, getLocaleContent, isLocale, pageMetadata, pagePath } from "@/lib/i18n";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -27,6 +27,7 @@ export default async function Guide({ params }: Props) {
   if (!isLocale(lang)) notFound();
   const c = getLocaleContent(lang);
   const g = c.guide;
+  const rtl = c.dir === "rtl";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -44,8 +45,8 @@ export default async function Guide({ params }: Props) {
     <article className="mx-auto max-w-3xl px-6 py-12 sm:py-16">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <LangSwitcher current={lang} kind="dpsi-law-guide" label={c.ui.languageLabel} />
-      <h1 className="mt-8 text-3xl sm:text-4xl font-semibold tracking-tight text-stone-900 text-balance">{g.h1}</h1>
-      <p className="mt-4 text-lg leading-relaxed text-stone-600">{g.standfirst}</p>
+      <h1 className="mt-8 text-3xl sm:text-4xl font-semibold tracking-tight text-stone-900 text-balance"><Bidi text={g.h1} rtl={rtl} /></h1>
+      <p className="mt-4 text-lg leading-relaxed text-stone-600"><Bidi text={g.standfirst} rtl={rtl} /></p>
       <p className="mt-3 text-sm text-stone-500">
         {c.ui.updated}: <time dateTime={MODIFIED}>{MODIFIED}</time>
       </p>
@@ -53,24 +54,24 @@ export default async function Guide({ params }: Props) {
       <div className="post-body mt-10">
         {g.sections.map((s) => (
           <section key={s.id} aria-labelledby={s.id}>
-            <h2 id={s.id}>{s.heading}</h2>
+            <h2 id={s.id}><Bidi text={s.heading} rtl={rtl} /></h2>
             {s.paragraphs.map((p, i) => (
               <p key={i} className="mt-4 first:mt-4">
-                <Rich text={p} />
+                <Rich text={p} rtl={rtl} />
               </p>
             ))}
             {s.list && (
               <ul className="mt-4">
                 {s.list.map((li, i) => (
                   <li key={i}>
-                    <Rich text={li} />
+                    <Rich text={li} rtl={rtl} />
                   </li>
                 ))}
               </ul>
             )}
             {s.after && (
               <p className="mt-4">
-                <Rich text={s.after} />
+                <Rich text={s.after} rtl={rtl} />
               </p>
             )}
           </section>

@@ -1,0 +1,206 @@
+import type { LocaleContent } from "./types";
+
+const pl: LocaleContent = {
+  lang: "pl",
+  nativeName: "Polski",
+  dir: "ltr",
+  ogLocale: "pl_PL",
+  ui: {
+    skipToContent: "Przejdź do treści",
+    navGuide: "Przewodnik",
+    navGlossary: "Słownik pojęć",
+    languageLabel: "Język",
+    otherPageLabel: "Materiały po polsku",
+    footerDisclaimer:
+      "Niezależna pomoc do nauki. Bez powiązań z Chartered Institute of Linguists (CIOL) i bez jego poparcia.",
+    englishSite: "Strona po angielsku",
+    glossaryTableNote:
+      "Na egzaminie i w sądzie obowiązuje angielski termin, więc zapamiętaj go dokładnie w takim brzmieniu, w jakim jest zapisany.",
+    colEnglish: "Po angielsku",
+    colTerm: "Po polsku",
+    colNote: "Uwaga",
+    ctaButton: "Pobierz w App Store",
+    updated: "Zaktualizowano",
+  },
+  guide: {
+    title: "DPSI Law egzamin: przewodnik dla tłumaczy ustnych w UK",
+    description:
+      "Egzamin DPSI Law (CIOL, poziom 6) krok po kroku: pięć modułów, sądy w Anglii i Walii, policja, codzienna nauka, terminy i opłaty. Dla tłumaczy ustnych w UK.",
+    h1: "DPSI Law: przewodnik po egzaminie dla tłumacza ustnego w UK",
+    standfirst:
+      "Co dokładnie zdajesz, jak działają sądy i komisariat w Anglii i Walii oraz jak uczyć się codziennie po 30 minut.",
+    sections: [
+      {
+        id: "scene",
+        heading: "Co dostaniesz z tego przewodnika: egzamin, sądy, komisariat i plan nauki",
+        paragraphs: [
+          "Zaczyna się odgrywanie roli na rozmowie wideo. Rozmówca gra policjanta albo adwokata i mówi zdanie, w którym pada słowo „remand” albo „bail”. Nie masz czasu na przygotowanie. Masz je przetłumaczyć teraz.",
+          "Problem polega na tym, że angielski termin i konkretne brytyjskie pojęcie nie pokrywają się z najbliższym polskim słowem. „Bail” to nie „kaucja”, „remand” to nie zwykłe „zatrzymanie”. Jeśli zawahasz się na ułamek sekundy, zwykle właśnie tam tracisz punkty.",
+          "Ten przewodnik opisuje egzamin prostym językiem, wyjaśnia dwa poziomy sądów karnych, pokazuje, jak wygląda komisariat, i podaje rutynę nauki na każdy dzień. Terminy znajdziesz osobno w [[słowniku pojęć]], z angielską nazwą obok polskiego wyjaśnienia.",
+        ],
+      },
+      {
+        id: "what-it-is",
+        heading: "Czym jest DPSI Law i jak wygląda egzamin",
+        paragraphs: [
+          "DPSI to Level 6 Diploma in Public Service Interpreting, czyli dyplom tłumacza ustnego usług publicznych na poziomie 6 brytyjskich kwalifikacji (RQF). Wydaje go CIOL Qualifications, instytucja egzaminacyjna Chartered Institute of Linguists (CIOL). To nie jest uprawnienie tłumacza przysięgłego. To kwalifikacja do tłumaczenia ustnego w sądach, na policji i w innych instytucjach publicznych.",
+          "Przy rejestracji wybierasz jedną z dwóch ścieżek: Law (prawo) albo Health (zdrowie). Ten przewodnik dotyczy ścieżki Law.",
+          "Egzamin zdajesz online, z domu, przez Virtual Centre CIOL. Kamera jest włączona przez cały czas, sprawdzają dokument tożsamości, a całość jest nagrywana.",
+          "Składa się z pięciu modułów. Musisz zdać wszystkie, w dowolnej kolejności, w ciągu trzech lat (rok pierwszego zaliczenia liczy się jako rok pierwszy). Każdy zdany moduł dostaje ocenę: Pass, Merit albo Distinction.",
+          "W sesji listopadowej 2026 polski był na liście języków dla Law. CIOL zastrzega sobie jednak prawo, by nie ustawić egzaminu w danym języku, więc sprawdzaj to co roku. CIOL nie publikuje progu zaliczenia ani odsetka zdawalności, więc nie podaję żadnych liczb.",
+        ],
+      },
+      {
+        id: "five-units",
+        heading: "Pięć modułów: co się dzieje w każdym z nich",
+        paragraphs: [
+          "Moduły 01 do 03 są ustne, 04 i 05 pisemne.",
+        ],
+        list: [
+          "Unit 01, tłumaczenie konsekutywne i symultaniczne. Ustnie, na Microsoft Teams, z żywym rozmówcą. Część A: konsekutywne odgrywanie ról, około 20 minut, rozmówca gra raz osobę mówiącą po angielsku, raz po polsku. Część B: symultaniczne, około 10 minut, dwa nagrania (jedno na angielski, jedno z angielskiego), bez zwalniania i powtarzania, szeptanie nie jest wymagane. Tematy scenek dostajesz zwykle około dwóch do trzech tygodni przed egzaminem, a w dniu egzaminu nie ma czasu na przygotowanie.",
+          "Unit 02, tłumaczenie a vista na angielski. Ustnie, z nagrywaniem.",
+          "Unit 03, tłumaczenie a vista z angielskiego na polski. W opublikowanym wzorcowym arkuszu: 5 minut na przeczytanie tekstu bez robienia notatek, potem do 5 minut na odczytanie go na głos, z nagrywaniem. Tekstem było zeznanie świadka. To dotyczy wzorca, a żywy format może się różnić, więc sprawdź u CIOL.",
+          "Unit 04, tłumaczenie pisemne na angielski. Poziom 5, tekst półformalny.",
+          "Unit 05, tłumaczenie pisemne z angielskiego na polski. Poziom 5. Wzorcowy arkusz daje 1 godzinę 10 minut, a tekstem były uwagi sędziego przy wymiarze kary.",
+        ],
+        after:
+          "W modułach pisemnych wolno używać papierowych słowników, glosariuszy i własnej wydrukowanej listy słówek. Nie wolno elektronicznych słowników, urządzeń, które zapisują informacje lub łączą się z internetem, ani notatek z kursu od lektora. Sprawdzanie pisowni i narzędzia do tłumaczenia muszą być wyłączone. Każdy moduł oceniany jest w trzech obszarach: dokładność i kompletność, sposób wykonania (w Unit 01 m.in. przełączanie języków, ton, bezstronność i interweniowanie tylko wtedy, gdy trzeba) oraz słownictwo, gramatyka i wymowa.",
+      },
+      {
+        id: "courts",
+        heading: "Sąd magistracki i Crown Court: gdzie trafia sprawa i dlaczego to ważne",
+        paragraphs: [
+          "Każda sprawa karna zaczyna się w sądzie magistrackim (Magistrates' Court), i tam kończy się większość z nich. Zwykle orzekają w nim trzej magistraci (lay magistrates), czyli ochotnicy bez wykształcenia prawniczego, z doradcą prawnym (legal adviser), albo sam sędzia okręgowy (district judge). Nie ma ławy przysięgłych. Sąd rozpoznaje wykroczenia i drobne przestępstwa (summary offences) oraz sprawy „either-way”, które zatrzymuje u siebie. Poważniejsze sprawy może odesłać do Crown Court.",
+          "Crown Court to sąd, w którym zasiada sędzia i dwunastoosobowa ława przysięgłych (jury). Trafiają tu poważne przestępstwa (indictable offences) oraz sprawy „either-way” skierowane z sądu magistrackiego albo takie, w których oskarżony wybrał proces z ławą przysięgłych. Tu też wymierza się kary w poważnych sprawach, a także rozpoznaje się odwołania od wyroków sądu magistrackiego.",
+          "Rodzaje czynów to trzy kategorie: summary (drobne, tylko sąd magistracki), either-way (mogą trafić do obu sądów) i indictable (poważne, Crown Court). Nie szukaj polskich nazw na siłę. Wyjaśnij pojęcie i zostaw angielski termin.",
+          "Pułapka: „remand”, „bail” i „adjournment” nie mają dokładnych polskich odpowiedników, więc nie podstawiaj pierwszego słowa z codziennego języka. „Bail” to też nie „parole”. Sprawozdania egzaminatorów wymieniają to rozróżnienie jako typową pomyłkę.",
+          "Co zrobić, gdy na egzaminie trafisz na termin, którego nie umiesz oddać? Opisz pojęcie dokładnie albo zostaw uznany angielski termin z krótkim wyjaśnieniem. Nie wymyślaj słowa.",
+        ],
+      },
+      {
+        id: "police-station",
+        heading: "Komisariat: zatrzymanie, przesłuchanie i ostrzeżenie PACE",
+        paragraphs: [
+          "Po zatrzymaniu (arrest) osoba trafia do aresztu policyjnego, gdzie odpowiada za nią custody sergeant, czyli funkcjonariusz prowadzący areszt. Zatrzymany ma prawo do adwokata. Jeśli nie ma własnego, może skorzystać z duty solicitor, dyżurnego adwokata, bezpłatnie. Przesłuchanie odbywa się „under caution”, czyli po ostrzeżeniu.",
+          "Ostrzeżenie wynika z ustawy Police and Criminal Evidence Act 1984 („PACE”). W Anglii i Walii brzmi tak: „You do not have to say anything. But it may harm your defence if you do not mention when questioned something which you later rely on in court. Anything you do say may be given in evidence.” Pierwsze zdanie mówi, że nie musisz nic mówić. Drugie ostrzega, że milczenie może zaszkodzić obronie, jeśli później w sądzie powołasz się na coś, czego nie wspomniałeś przy przesłuchaniu. Trzecie mówi, że wszystko, co powiesz, może zostać użyte jako dowód. Tłumacz oddaje całość, w pełnym brzmieniu, bez upraszczania.",
+          "Osoba poniżej 18 lat i dorosły w trudnej sytuacji (vulnerable adult) powinni mieć przy sobie appropriate adult, czyli odpowiednią pełnoletnią osobę towarzyszącą. Odpowiedź „no comment” jest zgodna z prawem i też trzeba ją przetłumaczyć.",
+          "Rola tłumacza jest prosta: tłumaczysz wszystko, w pierwszej osobie, niczego nie doradzasz, a gdy czegoś nie słyszysz albo potrzebujesz wyjaśnienia, mówisz o tym i tłumaczysz w obu językach, dlaczego interweniujesz. Scenki egzaminacyjne mogą dziać się na komisariacie albo na spotkaniu z adwokatem. W listopadzie 2026 były to m.in. przesłuchanie w sprawie podpalenia i spotkanie dyżurnego adwokata z zatrzymaną kobietą. To tylko przykłady, nie zapowiedź twoich tematów.",
+        ],
+      },
+      {
+        id: "where-marks-go",
+        heading: "Gdzie kandydaci tracą punkty według sprawozdań egzaminatorów",
+        paragraphs: [
+          "Sprawozdania egzaminatorów CIOL dla modułów pisemnych (czerwiec 2026, różne języki) wymieniają te same problemy. Brak wiedzy prawniczej, w sprawozdaniu dla farsi nazwany „principal weakness”. Terminy prawne tłumaczone dosłownie zamiast przyjętym odpowiednikiem. Mylenie bliskich pojęć, na przykład „bail” i „parole” albo terminów Crown Court. Kalki. Pomijanie zastrzeżeń, dat i nazwisk. Niespójny rejestr. Zbyt swobodne parafrazowanie. Brak sprawdzenia tekstu na końcu. Nie ma publicznego sprawozdania z egzaminów ustnych, więc to, co tu opisuję, dotyczy modułów pisemnych.",
+          "Te same sprawozdania radzą korzystać ze słowników prawniczych, dwujęzycznych glosariuszy, równoległych tekstów prawnych i arkuszy z poprzednich lat.",
+          "Przykład. Po polsku „zwolniony” może znaczyć trzy różne rzeczy. „Released on bail” to zwolnienie z aresztu do czasu rozprawy, często z warunkami. „Released under investigation” to zwolnienie bez kaucji i bez terminu, gdy policja nadal prowadzi dochodzenie. „Released after serving a sentence” to wyjście po odbyciu kary. Jedno polskie słowo ukrywa trzy różne konsekwencje prawne, a na egzaminie każda z nich wymaga innego sformułowania.",
+        ],
+      },
+      {
+        id: "daily-routine",
+        heading: "Rutyna na każdy dzień: 30 do 40 minut, minuta po minucie",
+        paragraphs: [
+          "Wiele osób planuje około trzech miesięcy nauki przed sesją. Oto dzień, który mieści się w pół godziny, i nie musi być idealny, tylko regularny.",
+        ],
+        list: [
+          "10 minut: 8 do 10 terminów prawniczych z fiszkami. Te same terminy wracają po 1 dniu, po 3 i po 7 dniach (powtarzanie w odstępach).",
+          "10 minut: przeczytaj na głos jeden krótki, prawdziwy brytyjski tekst (wokandę sądową, uwagi sędziego ze strony judiciary.uk, wzorcowe zeznanie świadka) i przetłumacz go a vista na polski, z zegarem.",
+          "10 minut: weź nagrany dialog albo własny i tłumacz konsekutywnie krótkimi kawałkami, nagrywając siebie. Posłuchaj, czy nie gubisz liczb, dat, nazwisk i zastrzeżeń.",
+          "5 minut: zapisz 3 nowe terminy z dokładnym brytyjskim pojęciem własnymi słowami w swojej liście słówek (wydrukowanej, bo możesz ją zabrać na moduły pisemne).",
+        ],
+        after:
+          "Dwa razy w tygodniu zrób pełny przebieg na czas. Na koniec wybierz jedną rzecz do zrobienia w tym tygodniu i zrób ją.",
+      },
+      {
+        id: "dates-and-fees",
+        heading: "Zanim się zapiszesz: terminy, opłaty i co daje zdany egzamin",
+        paragraphs: [
+          "Ścieżka Law jest oferowana dwa razy w roku: w czerwcu i w listopadzie. Rejestracja na czerwiec 2027 otwiera się w styczniu 2027, a wtedy CIOL publikuje też listę języków. Obowiązują minimalne liczby kandydatów, więc zapisz się wcześnie.",
+          "Opłaty podane przez CIOL w grudniu 2026: Unit 01 kosztuje 300 funtów, Unit 02 do 05 po 250 funtów, a komplet pięciu modułów albo dowolne cztery razem 995 funtów. Na 2027 sprawdź aktualne stawki u CIOL.",
+          "Zdany egzamin pozwala ubiegać się o wpis do NRPSI i pracę w sądach w ramach umów Ministerstwa Sprawiedliwości (Ministry of Justice). Potrzebne są też godziny doświadczenia w tłumaczeniu, których liczby tu nie podaję. Informacje oficjalne: strona CIOL Qualifications DPSI na ciol.org.uk. Nie podaję terminów, których nie ma w źródłach.",
+        ],
+      },
+    ],
+    ctaTitle: "Ćwicz te terminy w aplikacji DPSI Law",
+    ctaBody:
+      "Aplikacja na iPhone'a jest bezpłatna i po angielsku. Ma fiszki z prawniczym słownictwem z powtarzaniem w odstępach, talie i scenariusze tworzone przez AI, ponad 40 dialogów sądowych i z komisariatu z odtwarzaniem w stylu karaoke (możesz zatrzymać i nagrać własne tłumaczenie), serie dni nauki i odliczanie do egzaminu.",
+    glossaryLink: "Zobacz słownik pojęć",
+  },
+  glossary: {
+    title: "Słownik pojęć sądowych i policyjnych w UK po polsku",
+    description:
+      "57 pojęć z brytyjskiego sądu i policji (bail, remand, Crown Court, PACE) z polskim wyjaśnieniem i uwagą o użyciu. Pomoc dla kandydatów na DPSI Law.",
+    h1: "Słownik pojęć sądowych i policyjnych w UK",
+    standfirst:
+      "57 terminów z sądów w Anglii i Walii i z komisariatu, z polskim odpowiednikiem albo wyjaśnieniem oraz krótką uwagą o użyciu.",
+    howToUse: [
+      "Tam, gdzie polski nie ma jednego słowa, podaję krótkie wyjaśnienie z angielskim terminem w nawiasie. Nie próbuj tłumaczyć dosłownie.",
+      "Przeczytaj kolumnę „Uwaga”, bo to ona pokazuje, jak termin brzmi na sali sądowej albo w areszcie.",
+    ],
+    entries: [
+      { id: "bail", term: "zwolnienie z aresztu do czasu rozprawy (bail)", note: "Nie „kaucja” i nie „parole”: bail dotyczy czasu przed rozprawą i niekoniecznie wiąże się z pieniędzmi." },
+      { id: "unconditional-bail", term: "zwolnienie bez warunków (unconditional bail)", note: "Osoba ma tylko stawić się na wyznaczony termin, bez dodatkowych ograniczeń." },
+      { id: "conditional-bail", term: "zwolnienie z warunkami (conditional bail)", note: "Warunki to np. zakaz kontaktu, meldowanie się na policji albo godzina policyjna, i trzeba je odczytać w całości." },
+      { id: "remand-in-custody", term: "tymczasowe aresztowanie (remand in custody)", note: "Oskarżony czeka na rozprawę w areszcie; to nie jest odbywanie kary, więc nie tłumacz jak wyroku." },
+      { id: "adjournment", term: "odroczenie rozprawy (adjournment)", note: "Sąd przerywa sprawę i wyznacza nowy termin, często z decyzją o bail albo remand." },
+      { id: "indictment", term: "akt oskarżenia w Crown Court (indictment)", note: "Formalny dokument zarzutów w sądzie z ławą przysięgłych, nie to samo co charge na komisariacie." },
+      { id: "summons", term: "wezwanie do stawienia się w sądzie (summons)", note: "Osoba dostaje pismo z wezwaniem bez zatrzymania; nie myl z zeznaniem (witness summons)." },
+      { id: "charge-sheet", term: "karta zarzutów (charge sheet)", note: "Dokument z aresztu policyjnego z zarzutem, który osoba otrzymuje na piśmie." },
+      { id: "magistrates-court", term: "sąd magistracki (Magistrates' Court)", note: "Sąd niższego szczebla bez ławy przysięgłych, w którym zaczyna się każda sprawa karna." },
+      { id: "crown-court", term: "sąd Crown Court (z ławą przysięgłych)", note: "Poważne sprawy; zostaw angielską nazwę, bo nie ma polskiego odpowiednika." },
+      { id: "cps", term: "Prokuratura Koronna (Crown Prosecution Service, CPS)", note: "CPS decyduje o postawieniu zarzutów i prowadzi oskarżenie; nie jest to policja." },
+      { id: "duty-solicitor", term: "dyżurny adwokat (duty solicitor)", note: "Bezpłatny prawnik dostępny w areszcie i w sądzie dla osoby bez własnego." },
+      { id: "mitigation", term: "okoliczności łagodzące przedstawione przed wyrokiem (mitigation)", note: "Obrońca mówi je tuż przed wymiarem kary, żeby ją zmniejszyć." },
+      { id: "aggravating-factors", term: "okoliczności obciążające (aggravating factors)", note: "Sędzia wymienia je przy wymiarze kary jako powód do zaostrzenia wyroku." },
+      { id: "guilty-plea", term: "przyznanie się do winy (guilty plea)", note: "Oskarżony deklaruje to na początku rozprawy i może to obniżyć karę." },
+      { id: "not-guilty-plea", term: "nieprzyznanie się do winy (not guilty plea)", note: "Po takiej deklaracji sprawa idzie do procesu, i trzeba to oddać dokładnie, bez dopowiadania." },
+      { id: "caution-pace", term: "ostrzeżenie przed przesłuchaniem (caution, PACE)", note: "Trzyzdaniowa formuła z ustawy PACE; tłumacz ją w całości i bez upraszczania." },
+      { id: "breach-of-bail", term: "naruszenie warunków zwolnienia (breach of bail)", note: "Może skończyć się ponownym zatrzymaniem; chodzi o warunki bail, nie o nowe przestępstwo." },
+      { id: "suspended-sentence", term: "kara w zawieszeniu (suspended sentence)", note: "Kara pozbawienia wolności, którą oskarżony odbywa tylko, jeśli złamie warunki w okresie zawieszenia." },
+      { id: "community-order", term: "kara wykonywana na wolności (community order)", note: "Np. nieodpłatna praca lub nadzór, bez więzienia; w polskim nie ma dokładnego odpowiednika." },
+      { id: "custodial-sentence", term: "kara pozbawienia wolności (custodial sentence)", note: "Wyrok z wykonaniem w więzieniu; odróżnij od kary w zawieszeniu." },
+      { id: "hearsay", term: "dowód ze słyszenia (hearsay)", note: "Relacja z cudzych słów zamiast własnych obserwacji świadka; zasadniczo ograniczona jako dowód." },
+      { id: "cross-examination", term: "przesłuchanie krzyżowe (cross-examination)", note: "Prowadzi je druga strona, często szybkimi pytaniami; tłumacz w pierwszej osobie i nie łagodź pytań." },
+      { id: "witness-statement", term: "zeznanie świadka na piśmie (witness statement)", note: "Podpisane oświadczenie; często pojawia się jako tekst do tłumaczenia a vista." },
+      { id: "victim-personal-statement", term: "oświadczenie pokrzywdzonego o skutkach przestępstwa (victim personal statement)", note: "Pokrzywdzony opisuje, jak przestępstwo wpłynęło na jego życie, a sąd może to wziąć pod uwagę przy wyroku." },
+      { id: "restraint-order", term: "zakaz zbliżania się i kontaktu (restraint order)", note: "W polskim nie ma jednego słowa, więc podaj sens zakazu i zostaw angielski termin." },
+      { id: "binding-over", term: "zobowiązanie do zachowania spokoju pod rygorem kary (binding over)", note: "Sąd zobowiązuje osobę do zachowania porządku i może orzec zapłatę kwoty w razie złamania; nie ma polskiego odpowiednika." },
+      { id: "probation", term: "kuratela sądowa i nadzór (probation)", note: "Służba nadzoru nad osobami skazanymi; nie myl z okresem próby w pracy." },
+      { id: "disclosure", term: "ujawnienie materiałów dowodowych stronom (disclosure)", note: "Prokuratura musi pokazać obronie materiały, które mogą mieć znaczenie, i to nie to samo co zwykłe „ujawnienie”." },
+      { id: "legal-aid", term: "pomoc prawna finansowana z budżetu (legal aid)", note: "Państwo pokrywa koszty adwokata przy spełnieniu kryteriów; dyżurny adwokat w areszcie jest bezpłatny." },
+      { id: "either-way-offence", term: "przestępstwo „either-way” (może być rozpoznane w obu sądach)", note: "Nie ma polskiej nazwy: sprawa trafia do sądu magistrackiego albo do Crown Court, zależnie od decyzji." },
+      { id: "summary-offence", term: "wykroczenie lub drobne przestępstwo (summary offence)", note: "Rozpoznaje je wyłącznie sąd magistracki, bez ławy przysięgłych." },
+      { id: "indictable-offence", term: "poważne przestępstwo rozpoznawane w Crown Court (indictable offence)", note: "Sprawy najpoważniejsze, zawsze w sądzie z ławą przysięgłych." },
+      { id: "acquittal", term: "uniewinnienie (acquittal)", note: "Wyrok, po którym oskarżony jest wolny; nie znaczy, że udowodniono niewinność." },
+      { id: "conviction", term: "skazanie (conviction)", note: "Uznanie winy przez sąd, a wyrok (sentence) bywa ogłaszany osobno, później." },
+      { id: "appeal", term: "odwołanie (appeal)", note: "Od wyroku sądu magistrackiego odwołuje się do Crown Court." },
+      { id: "warrant", term: "nakaz sądowy (warrant)", note: "Najczęściej nakaz zatrzymania (arrest warrant) albo przeszukania; dopowiedz, o jaki chodzi." },
+      { id: "arrest", term: "zatrzymanie (arrest)", note: "Policjant ma podać powód zatrzymania; tłumacz to razem z ostrzeżeniem." },
+      { id: "custody-sergeant", term: "sierżant prowadzący areszt policyjny (custody sergeant)", note: "Zatwierdza zatrzymanie i informuje zatrzymanego o prawach." },
+      { id: "appropriate-adult", term: "odpowiednia dorosła osoba towarzysząca (appropriate adult)", note: "Dla osób poniżej 18 lat i dorosłych w trudnej sytuacji; to nie to samo co adwokat." },
+      { id: "interpreters-oath", term: "przysięga tłumacza (interpreter's oath)", note: "Tłumacz składa ją w sądzie, że wiernie przetłumaczy to, co usłyszy." },
+      { id: "defendant", term: "oskarżony (defendant)", note: "W sądzie tak nazywa się osobę, której dotyczy sprawa, a „suspect” to osoba na komisariacie." },
+      { id: "prosecution", term: "oskarżenie (prosecution)", note: "Strona, która przedstawia dowody winy, zwykle w imieniu CPS." },
+      { id: "defence", term: "obrona (defence)", note: "Strona oskarżonego; w ostrzeżeniu PACE słowo „defence” ma to samo znaczenie." },
+      { id: "solicitor", term: "adwokat doradca (solicitor)", note: "Prawnik, który doradza klientowi i występuje w sądach niższych; brytyjski podział na solicitora i barristera nie ma polskiego odpowiednika." },
+      { id: "barrister", term: "adwokat występujący w sądzie wyższym (barrister)", note: "Zwykle zatrudniany przez solicitora do wystąpienia w Crown Court." },
+      { id: "judge", term: "sędzia (judge)", note: "W sądzie magistrackim zwykle są magistraci albo „district judge”, a w Crown Court „judge”." },
+      { id: "jury", term: "ława przysięgłych (jury)", note: "Dwanaście osób w Crown Court, które ustalają, czy oskarżony jest winny." },
+      { id: "verdict", term: "werdykt (verdict)", note: "Ława ogłasza „guilty” albo „not guilty”, a tłumacz oddaje to bez opóźnienia." },
+      { id: "sentence", term: "wyrok jako kara (sentence)", note: "Wymiar kary po skazaniu; angielski rozróżnia to od „verdict”." },
+      { id: "fine", term: "grzywna (fine)", note: "Kwota do zapłaty podawana w funtach; sprawdź liczby i terminy płatności." },
+      { id: "examination-in-chief", term: "przesłuchanie świadka przez stronę, która go powołała (examination-in-chief)", note: "Pierwsza faza zeznań, przed przesłuchaniem krzyżowym." },
+      { id: "right-to-silence", term: "prawo do milczenia (right to silence)", note: "W UK milczenie może zaszkodzić obronie, jeśli później oskarżony powoła się na coś, czego nie podał na policji." },
+      { id: "charge", term: "postawienie zarzutu (charge)", note: "Policja lub CPS formalnie zarzuca czyn; to więcej niż samo zatrzymanie." },
+      { id: "parole", term: "warunkowe zwolnienie z więzienia (parole)", note: "Dotyczy odbywającego już karę, więc nie myl z bail, które jest przed rozprawą." },
+      { id: "pre-sentence-report", term: "raport przed wyrokiem (pre-sentence report)", note: "Sporządza go służba probation na zlecenie sądu, a sąd często odracza wyrok, żeby go poznać." },
+      { id: "legal-adviser", term: "doradca prawny sądu (legal adviser)", note: "Prawnik pomagający magistratom; sam nie orzeka i nie jest obrońcą." },
+    ],
+    ctaTitle: "Ćwicz te terminy z fiszkami z powtarzaniem w odstępach i ćwiczeniami sądowymi. Bezpłatnie na iPhone'a.",
+    ctaBody:
+      "Aplikacja DPSI Law jest po angielsku. Fiszki, dialogi sądowe i z komisariatu oraz odliczanie do egzaminu są w jednym miejscu.",
+    guideLink: "Przeczytaj przewodnik po egzaminie",
+  },
+};
+
+export default pl;

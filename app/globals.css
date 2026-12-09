@@ -33,14 +33,28 @@ body {
 .post-body a { color: var(--color-teal-700); text-decoration: underline; text-underline-offset: 3px; }
 .post-body a:hover { color: var(--color-teal-900); }
 .post-body a:focus-visible { outline: 2px solid var(--color-teal-600); outline-offset: 2px; border-radius: 2px; }
-.post-body ul, .post-body ol { padding-left: 1.4rem; }
+.post-body ul, .post-body ol { padding-inline-start: 1.4rem; }
 .post-body ul { list-style: disc; }
 .post-body ol { list-style: decimal; }
 .post-body li + li { margin-top: 0.4rem; }
 .post-body strong { color: var(--color-stone-900); font-weight: 600; }
 .post-body code { font-size: 0.9em; background: var(--color-stone-100); padding: 0.1rem 0.35rem; border-radius: 0.3rem; }
-.post-body blockquote { border-left: 3px solid var(--color-teal-300); padding-left: 1rem; color: var(--color-stone-600); }
+.post-body blockquote { border-inline-start: 3px solid var(--color-teal-300); padding-inline-start: 1rem; color: var(--color-stone-600); }
 .post-body .table-wrap { overflow-x: auto; }
 .post-body table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
-.post-body th, .post-body td { border-bottom: 1px solid var(--color-stone-200); padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; }
+.post-body th, .post-body td { border-bottom: 1px solid var(--color-stone-200); padding: 0.6rem 0.75rem; text-align: start; vertical-align: top; }
 .post-body th { color: var(--color-stone-900); font-weight: 600; background: var(--color-stone-100); }
+
+/* Script-specific fonts for the translated guides. CJK uses system fonts. */
+html[lang="ar"] body, html[lang="ur"] body {
+  font-family: var(--font-naskh), "Geeza Pro", "Noto Naskh Arabic", system-ui, sans-serif;
+}
+html[lang="ur"] body { line-height: 1.9; }
+html[lang="fa"] body {
+  font-family: var(--font-vazir), Tahoma, system-ui, sans-serif;
+}
+html[lang="zh-Hans"] body {
+  font-family: var(--font-inter), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+}
+/* Latin terms inside RTL text keep their own direction. */
+.term-en { unicode-bidi: isolate; direction: ltr; }
